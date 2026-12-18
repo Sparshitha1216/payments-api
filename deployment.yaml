@@ -1,5 +1,2 @@
-<<<<<<< HEAD
-replicas: 3
-=======
 replicas: 5
->>>>>>> feature-scale
+
